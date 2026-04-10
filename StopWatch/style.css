@@ -1,0 +1,51 @@
+body {
+    font-family: 'Courier New', monospace;
+    font-size: 15px;
+}
+
+.container {
+    margin: 20px auto;
+    width: 270px;
+    padding: 15px;
+    text-align: center;
+    user-select: none;
+}
+
+.text {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#timer {
+    height: 120px;
+    line-height: 120px;
+    font-size: 48px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.btn {
+    width: 150px;
+    height: 45px;
+    border: solid black 2px;
+    border-radius: 5px;
+    background: #ddd;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.inactive {
+    opacity: 0.4;
+    pointer-events: none;
+}
